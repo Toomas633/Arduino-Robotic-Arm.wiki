@@ -1,1 +1,1 @@
-Welcome to the Arduino-Robotic-Arm wiki!
+![](https://i.redd.it/6kugvzsh7fk61.jpg)
